@@ -9,20 +9,20 @@ Les joueurs peuvent se voler des cases entre eux, c'est a dire que si un joueur 
 ## Élément interactif
 Dans Data Hack Battle il y'a plusieurs éléments interactifs comme les QTE, en effet pour par exemple valider ses cases nous allons avoir besoin  d'effectuer un combo de touche appelé QTE (Quick Time Event), se combo aura 4 touches pour valider les cases et 2 touches pour prendre un bonus.
 
-<div align=center><h3>Antenne</h3></div>  
-<p align=justify>
-Les antennes vont permettre de pouvoir valider ses cases afin de pouvoir gagner du score elles sont disposés de manières aléatoires au bord de la map, le nombre d'antenne varie selon le nombre de joueurs, aucune antenne est attribué a un joueur c'est a dire que n'importe qui peut utilise n'importe quel antenne.      
-</p>
+### Antenne
 
-<div align=center><h3>Bonus</h3></div>  
-<p align=justify>
+Les antennes vont permettre de pouvoir valider ses cases afin de pouvoir gagner du score elles sont disposés de manières aléatoires au bord de la map, le nombre d'antenne varie selon le nombre de joueurs, aucune antenne est attribué a un joueur c'est a dire que n'importe qui peut utilise n'importe quel antenne.      
+
+
+### Bonus 
+
 Différent bonus sont disponibles dans Data Hack Battle ce qui va permettre d'aider les joueurs en difficultés car les bonus auront un effet de rubber band ce qui veut dire que le plus en difficultés aura plus de chance d'avoir des bonus autour de lui pour lui permettre de rattraper son retard.
 Il existe 3 types de bonus : 
 
 *   Les bonus stun cela affecte les adversaires qui applique un effet negatif pour ralentir l'avancer des joueurs
 *   Les bonus d'obtention de case ce qui va aider le joueur a avoir plus de cases d'un coup 
 *   Les bonus power-up cela donne une amélioration temporaire à celui qui l'obtient           
-</p>
+
 
 ## Liste bonus
 
