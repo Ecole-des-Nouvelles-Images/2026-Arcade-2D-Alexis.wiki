@@ -1,7 +1,7 @@
 <p align = center><img alt="Logo_Data_Hack_Battle" src="qsdsqdq" /></p>
 <hr>
 
-0. [Index](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki)
+0. [Index](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki)
 1. [Concept](https://github.com/igorsincic98/Dig-Dug/wiki/Concept)
 1. [Interface](https://github.com/igorsincic98/Dig-Dug/wiki/Interface)
 1. [Univers](https://github.com/igorsincic98/Dig-Dug/wiki/Univers)
