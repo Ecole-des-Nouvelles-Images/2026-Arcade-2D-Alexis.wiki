@@ -46,12 +46,27 @@ Le firewall permet de protéger les cases du joueurs qui l'active car cela va pe
 Le bonus inversé va permettre d'inversé les touches de ces adversaires pendant un certain temps.  
 </p>
 
-<div align=center><h3>Bonus Vague de Glitch</h3></div>
+<div align=center><h3>Bonus Vague de Glitch (Obtention de cases)</h3></div>
 <p align=justify>
 La vague de glitch va permettre au joueur de hacker toutes les cases sur l'axe vertical ou horizontal tout dépendras de la version ramassé.   
 </p>
 
-<div align=center><h3>Bonus Ondulation</h3></div>
+<div align=center><h3>Bonus Ondulation(Obtention de cases)</h3></div>
 <p align=justify>
 Le bonus d'ondulation permet de créer une zones autour du joueur afin de hacker les cases autour de lui dans un rayon de 2 cases autour.
+</p>
+
+<div align=center><h3>Bonus Backdoor</h3></div>
+<p align=justify>
+Le bonus backdoor va faire glitch certaine cases qui vont exploser et qui vont hacker les cases autour de celle ci.  
+</p>
+
+<div align=center><h3>Bonus Vague de Glitch (Stun)</h3></div>
+<p align=justify>
+La vague de glitch va permettre au joueur de stun tout les joueurs sur l'axe vertical ou horizontal tout dépendras de la version ramassé  
+</p>
+
+<div align=center><h3>Bonus Ondulation (Stun)</h3></div>
+<p align=justify>
+Le bonus d'ondulation permet de créer une zones autour du joueur afin de stun les joueurs autour de lui dans un rayon de 2 cases autour.
 </p>
