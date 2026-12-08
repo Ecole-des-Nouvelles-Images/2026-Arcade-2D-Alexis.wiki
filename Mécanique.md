@@ -18,9 +18,10 @@ Les antennes vont permettre de pouvoir valider ses cases afin de pouvoir gagner 
 <p align=justify>
 Différent bonus sont disponibles dans Data Hack Battle ce qui va permettre d'aider les joueurs en difficultés car les bonus auront un effet de rubber band ce qui veut dire que le plus en difficultés aura plus de chance d'avoir des bonus autour de lui pour lui permettre de rattraper son retard.
 Il existe 3 types de bonus : 
-* Les bonus stun cela affecte les adversaires qui applique un effet negatif pour ralentir l'avancer des joueurs
-* Les bonus d'obtention de case ce qui va aider le joueur a avoir plus de cases d'un coup 
-* Les bonus power-up cela donne une amélioration temporaire à celui qui l'obtient           
+
+*   Les bonus stun cela affecte les adversaires qui applique un effet negatif pour ralentir l'avancer des joueurs
+*   Les bonus d'obtention de case ce qui va aider le joueur a avoir plus de cases d'un coup 
+*   Les bonus power-up cela donne une amélioration temporaire à celui qui l'obtient           
 </p>
 
 ## Liste bonus
@@ -70,3 +71,6 @@ La vague de glitch va permettre au joueur de stun tout les joueurs sur l'axe ver
 <p align=justify>
 Le bonus d'ondulation permet de créer une zones autour du joueur afin de stun les joueurs autour de lui dans un rayon de 2 cases autour.
 </p>
+
+## Score
+Dans Data Hack Battle le système de score est simple le score s'incrémente en fonction du nombre de case validé par le joueur ce qui signifie que si il valide 10 case son score s'incrémente de 10 pour la manche actuel, le score s'incrémente entre les manche c'est à dire que si le joueur a eu 10 de score à la manche 1 et 40 de score à la manche 2 il a au total 40 de score. 
