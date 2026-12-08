@@ -25,6 +25,3 @@
   - 1. [Gain de vie](https://github.com/igorsincic98/Dig-Dug/wiki/M%C3%A9canique#gain-de-vie)
 ### 6. [Level Design ](https://github.com/igorsincic98/Dig-Dug/wiki/Level-Design)
 ### 7. [Sound Design](https://github.com/igorsincic98/Dig-Dug/wiki/Sound-Design)
-
-<hr>
-<div align=center><img src="https://static.wikia.nocookie.net/digdug/images/a/af/Fygar_pac8.gif/revision/latest?cb=20230412025749">   <img src="https://static.wikia.nocookie.net/digdug/images/8/8d/Pooka_pac8.gif/revision/latest?cb=20230411042035">   <img src="https://static.wikia.nocookie.net/digdug/images/8/8d/Pooka_pac8.gif/revision/latest?cb=20230411042035">   <img src="https://static.wikia.nocookie.net/digdug/images/a/af/Fygar_pac8.gif/revision/latest?cb=20230412025749"></div>
