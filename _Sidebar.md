@@ -15,7 +15,7 @@
      1. [Élément interactif](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/M%C3%A9canique#%C3%A9l%C3%A9ment-interactif)
         1. [Antenne](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/M%C3%A9canique#antenne)
         1. [Bonus](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/M%C3%A9canique#bonus)
-     1. [Liste de bonus](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/M%C3%A9canique#liste-bonus)
+     1. [Liste bonus](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/M%C3%A9canique#liste-bonus)
      1. [Score](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/M%C3%A9canique#score)
 1. [Level Design ](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/Level-Design)
 1. [Sound Design](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/Sound-Design)
