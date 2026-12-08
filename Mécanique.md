@@ -7,7 +7,9 @@ deux joueurs ne peuvent pas être sur la même case.
 Les joueurs peuvent se voler des cases entre eux, c'est a dire que si un joueur passe sur une case déjà colorés par l'un des joueurs la case prends la couleurs de celui qui viens de passé par dessus.
 
 ## Élément interactif
-Dans Data Hack Battle il y'a plusieurs éléments interactifs comme les bonus, différents bonus existe : 
+Dans Data Hack Battle il y'a plusieurs éléments interactifs comme les QTE, en effet pour par exemple valider ses cases nous allons avoir besoin  d'effectuer un combo de touche appelé QTE (Quick Time Event), se combo aura 4 touches pour valider les cases et 2 touches pour prendre un bonus.
+
+ <div align=center><h3>les antennes</h3></div>  
 
 <div align=center><h3>Bonus Café</h3></div>
 
