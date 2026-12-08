@@ -1,1 +1,4 @@
-L'univers du jeu de Data Hack Battle se déroule dans un cyber espace. la plus part des élèment d'interface font référence à des fanêtre d'application ou autre élément informatique. La plus part des élèment du gameplay et du plateau de jeu sont virtualisé dans un thème néon glitch. Les Hacker sont les seuls élèment du jeu qui ne sont hors du cyber espace et contrôle nos avatar.
+# Direction artistique
+Les jeu se déroulant dans un cyber-espace, la plus part des assets sont dans une ambiance néont, glitch et vurtuel et futuriste. Les élèment d'interfasse font penser à des fenêtres d'application futuriste.
+
+# Histoire
