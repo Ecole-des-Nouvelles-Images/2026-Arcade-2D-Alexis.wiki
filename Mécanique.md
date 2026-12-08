@@ -23,7 +23,7 @@ Il existe 3 types de bonus :
 * Les bonus power-up cela donne une amélioration temporaire à celui qui l'obtient           
 </p>
 
-## Liste de bonus
+## Liste bonus
 
 <div align=center><h3>Bonus Café</h3></div>
 
