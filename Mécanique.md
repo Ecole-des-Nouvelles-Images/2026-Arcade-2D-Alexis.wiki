@@ -6,7 +6,7 @@ deux joueurs ne peuvent pas être sur la même case.
 ## Vol de case 
 Les joueurs peuvent se voler des cases entre eux, c'est a dire que si un joueur passe sur une case déjà colorés par l'un des joueurs la case prends la couleurs de celui qui viens de passé par dessus.
 
-## Elément interactif
+## Élément interactif
 Dans Data Hack Battle il y'a plusieurs éléments interactifs comme les bonus, différents bonus existe : 
 
 <div align=center><h3>Bonus Café</h3></div>
