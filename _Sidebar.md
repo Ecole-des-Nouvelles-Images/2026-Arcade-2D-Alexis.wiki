@@ -11,6 +11,7 @@
      3. [Condition de fin de partie](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/Boucle-de-gameplay#condition-de-fin-de-partie)
 1. [Mécanique](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/M%C3%A9canique)
      1. [Déplacement](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/M%C3%A9canique#d%C3%A9placement)
+     1. [Vol de case](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/M%C3%A9canique#vol-de-case)
      1. [Élément interactif](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/M%C3%A9canique#%C3%A9l%C3%A9ment-interactif)
         1. [Antenne](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/M%C3%A9canique#les-rochers)
         1. [Bonus](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/M%C3%A9canique#-bonus-l%C3%A9gume-)
