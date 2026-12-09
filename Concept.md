@@ -4,3 +4,5 @@ Le but : **Avoir le plus haut score parmi les autres joueurs pour gagner la manc
 
 La zone de jeu est horizontal et fini dans une arène composé d'une grille de case de 11 par 7. Celle-ci passe de 8 par 7 dans le cas ou il n'y a que 2 joueurs.
 
+*image d'un exemple de manche*
+
