@@ -1,17 +1,16 @@
 # Mécanique 
 ## Déplacement 
-Les joueurs peuvent se déplacer de façon orthogonal de case en case de haut en bas et de gauche a droite sur une grille,
-deux joueurs ne peuvent pas être sur la même case. 
+Les joueurs peuvent se déplacer de façon orthogonal de case en case sur une grille, deux joueurs ne peuvent pas être sur la même case. 
 
 ## Vol de case 
-Les joueurs peuvent se voler des cases entre eux, c'est a dire que si un joueur passe sur une case déjà colorés par l'un des joueurs la case prends la couleurs de celui qui viens de passé par dessus.
+Les joueurs peuvent se voler des cases entre eux, c'est a dire que si un joueur passe sur une case déjà colorés par l'un des joueurs la case aura un effet visuel qui montrera au joueur qu'il a bien volé la case en passant par dessus.
 
 ## Élément interactif
-Dans Data Hack Battle il y'a plusieurs éléments interactifs comme les QTE, en effet pour par exemple valider ses cases nous allons avoir besoin  d'effectuer un combo de touche appelé QTE (Quick Time Event), se combo aura 4 touches pour valider les cases et 2 touches pour prendre un bonus.
+Dans Data Hack Battle il y'a plusieurs éléments interactifs comme les QTE, en effet pour par exemple valider ses cases nous allons avoir besoin  d'effectuer un combo de touche appelé QTE (Quick Time Event), se combo aura 4 touches pour valider les cases au niveau des antennes et 2 touches pour prendre un bonus. En cas de stun d'un adversaire le QTE s'interrompt.  
 
 ### Antenne
 
-Les antennes vont permettre de pouvoir valider ses cases afin de pouvoir gagner du score elles sont disposés de manières aléatoires au bord de la map, le nombre d'antenne varie selon le nombre de joueurs, aucune antenne est attribué a un joueur c'est a dire que n'importe qui peut utilise n'importe quel antenne.      
+Les antennes vont permettre de pouvoir valider ses cases afin de pouvoir gagner du score elles sont disposés de manières aléatoires au bord de la map, le nombre d'antenne varie selon le nombre de joueurs, aucune antenne est attribué a un joueur c'est a dire que n'importe qui peut utilise n'importe quel antenne, une fois une antenne utilisé elle est repositionné de manière aléatoire. En cas d'échec du QTE le joueur est propulsé d'une case en arrière et stun pendant quelque seconde.        
 
 
 ### Bonus 
