@@ -15,7 +15,8 @@ Les antennes vont permettre de pouvoir valider ses cases afin de pouvoir gagner 
 
 ### Bonus 
 
-Différent bonus sont disponibles dans Data Hack Battle ce qui va permettre d'aider les joueurs en difficultés car les bonus auront un effet de rubber band ce qui veut dire que le plus en difficultés aura plus de chance d'avoir des bonus autour de lui pour lui permettre de rattraper son retard.
+Différent bonus sont disponibles dans Data Hack Battle ce qui va permettre d'aider les joueurs en difficultés car les bonus auront un effet de rubber band ce qui veut dire que le plus en difficultés aura plus de chance d'avoir des bonus autour de lui pour lui permettre de rattraper son retard. En cas d'échec du QTE le joueur est propulsé une case en arrière.
+
 Il existe 3 types de bonus : 
 
 *   Les bonus stun cela affecte les adversaires qui applique un effet négatif pour ralentir l'avancer des joueurs
