@@ -13,6 +13,8 @@ Les joueurs se déplace sur la grille et sélectionnent des cases en allant dess
 ## Validation
 Pour valider les cases sélectionnées, le joueur doit aller sur la case voisine d'une antenne se trouvant en bord de map hors de la grille. Il devra réaliser un QTE de 4 touche. Une fois fait et réussi, les cases sélectionnées vont se valider avant de repasser à neutre et incrémenter le score selon le nombre de case validé.
 
+*image validation QTE antenne*
+
 ## Fin de la manche & condition de victoire
 
 La manche se termine quand le temps imparti de la manche arrive à 0. Quand cela arrive, toutes les actions des joueurs en court son annulé. Le joueur qui à le plus haut score alors parmi les autres joueurs gagne cette manche.
