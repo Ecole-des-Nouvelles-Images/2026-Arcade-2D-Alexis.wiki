@@ -6,7 +6,7 @@
 1. [Interface](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/Interface)
 1. [Univers](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/Univers)
 1. [Boucle de gameplay](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/Boucle-de-gameplay)
-     1. [Début de partie](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/Boucle-de-gameplay#d%C3%A9but-de-partie)
+     1. [Début de la manche](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/Boucle-de-gameplay#d%C3%A9but-de-la-manche)
      2. [Gameplay](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/Boucle-de-gameplay#Gameplay)
      3. [Condition de victoire](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/Boucle-de-gameplay#condition-de-victoire)
 1. [Mécanique](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/M%C3%A9canique)
