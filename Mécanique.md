@@ -31,10 +31,10 @@ Il existe 3 types de bonus :
 |Café|Il permet aux joueurs d'avoir un boost de vitesse durant quelques secondes afin de pouvoir se déplacer plus vite et colorés plus de cases que d'habitude|Power-up|
 |AutoHack|Le autohack permet au joueur de ne pas perdre de temps durant la phase de QTE pendant un temps imparti car ce bonus permet d'appuyer sur n'importe quelle touche durant un QTE|Power-up|
 |FireWall|Le firewall permet de protéger les cases du joueurs qui l'active car cela va permettre de bloquer le déplacement des adversaires sur ces cases afin que cela bloque le vole de cases pendant un certain temps|Power-up|
-|Inversé|Le bonus inversé va permettre d'inverser les touches de ces adversaires pendant un certain temps|Stun|
 |Vague de Glitch|La vague de glitch va permettre au joueur de hacker toutes les cases sur l'axe vertical ou horizontal tout dépendra de la version ramassée|Obtention de case|
 |Ondulation|Le bonus d'ondulation permet de créer une zone autour du joueur afin de hacker les cases autour de lui dans un rayon de 2 cases autour|Obtention de case|
 |Backdoor|Le bonus backdoor va faire glitch certaines cases qui vont exploser et qui vont hacker les cases autour de celle-ci|Obtention de case|
+|Inversé|Le bonus inversé va permettre d'inverser les touches de ces adversaires pendant un certain temps|Stun|
 |Vague de Glitch|La vague de glitch va permettre au joueur de stun tout les joueurs sur l'axe vertical ou horizontal tout dépendras de la version ramassé|Stun|
 |Ondulation|Le bonus d'ondulation permet de créer une zone autour du joueur afin de stun les joueurs autour de lui dans un rayon de 2 cases autour|Stun|
   
