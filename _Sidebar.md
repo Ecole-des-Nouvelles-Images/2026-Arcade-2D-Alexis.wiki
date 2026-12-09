@@ -8,7 +8,7 @@
 1. [Boucle de gameplay](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/Boucle-de-gameplay)
      1. [Début de la manche](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/Boucle-de-gameplay#d%C3%A9but-de-la-manche)
      2. [Gameplay](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/Boucle-de-gameplay#Gameplay)
-     3. [Condition de victoire](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/Boucle-de-gameplay#condition-de-victoire)
+     3. [Fin de manche & condition de victoire](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/Boucle-de-gameplay#condition-de-victoire)
 1. [Mécanique](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/M%C3%A9canique)
      1. [Déplacement](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/M%C3%A9canique#d%C3%A9placement)
      1. [Vol de case](/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Alexis/wiki/M%C3%A9canique#vol-de-case)
